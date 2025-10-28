@@ -81,7 +81,7 @@ Aerofit’s market research team seeks to determine how customer characteristics
        - Education
        - Age
        - Marital Status
-  This will allow personalized product recommendations and improve conversion rates.
+     This will allow personalized product recommendations and improve conversion rates.
 
   2. Product Demonstration Strategy
      - High-Income & Active Buyers :
