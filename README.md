@@ -1,4 +1,4 @@
-# Customer-Analysis-Home-Fitness-Equipment-Industry
+# Customer Analysis : Home Fitness Equipment Industry
 This project analyzes Aerofit’s treadmill customer data to identify key demographic and behavioral characteristics influencing product preference. Through descriptive analytics and probability-based insights, it develops customer profiles to support targeted marketing and product recommendations.
 
 # Project Overview
