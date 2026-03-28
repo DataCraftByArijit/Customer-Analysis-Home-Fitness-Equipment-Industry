@@ -1,107 +1,66 @@
-# Customer Analysis : Home Fitness Equipment Industry
-This project analyzes Aerofit’s treadmill customer data to identify key demographic and behavioral characteristics influencing product preference. Through descriptive analytics and probability-based insights, it develops customer profiles to support targeted marketing and product recommendations.
+# Customer Analysis for AeroFit (Industry : Home Fitness Equipment)
+This project explores AeroFit’s treadmill customer data from the past three months to analyze how purchasing behavior and product preference vary across different demographics — focusing on age, gender, education, marital status, income, fitness level, and expected usage.
 
 # Project Overview
-Aerofit, a prominent fitness equipment brand, aims to enhance its marketing and sales strategy by understanding its treadmill customers better. This project performs descriptive analytics on Aerofit’s customer dataset to explore variations in demographics and purchasing behavior across treadmill models. Using tables, charts, and two-way contingency analyses, the study identifies customer segments most likely to prefer each product. Conditional and marginal probabilities are computed to uncover relationships among variables like age, income, and product type, helping the company tailor product recommendations and promotional strategies effectively.
+This project examines AeroFit’s treadmill sales data to uncover how spending behavior and model preferences vary across different customer profiles. It aims to answer key questions such as: Which demographic is most likely to buy the premium KP781 model? How do fitness levels and income correlate with the treadmill tier purchased? The insights derived can help AeroFit refine its marketing, product demonstration strategies, and sales upselling for better customer targeting.
 
 # Problem Statement
-Aerofit’s market research team seeks to determine how customer characteristics differ across treadmill models. Understanding these differences will enable the company to recommend suitable products to new customers and design targeted marketing campaigns to improve sales conversion and customer satisfaction.
+The market research team at AeroFit wants to identify the characteristics of the target audience for each type of treadmill offered by the company, to provide a better recommendation of the treadmills to the new customers. The team decides to investigate whether there are differences across the product with respect to customer characteristics.
 
 # Objectives
-  - Identify demographic and behavioral characteristics of customers for each treadmill model.
-  - Perform descriptive analytics to create detailed customer profiles.
-  - Construct two-way contingency tables to explore relationships between customer attributes and product types.
-  - Compute marginal and conditional probabilities to quantify associations between variables.
-  - Derive insights to support personalized product recommendations and data-driven marketing strategies.
+  * Perform descriptive analytics to create a customer profile for each AeroFit treadmill product by developing appropriate tables and charts.
+  * Construct two-way contingency tables for each product and compute all conditional and marginal probabilities along with their business impacts.
+  * Perform missing value and outlier detection to ensure data quality.
+  * Explore relationships and correlations among different factors using heatmaps and pair plots.
+  * Provide clear, actionable recommendations for the business based on the analytical inferences without using technical jargon.
 
-# Dataset Overview
-  - Dataset Name: Aerofit_treadmill.csv
-  - Observation Period: 3 months
-  - Data Type: Customer purchase and demographic data
-
-# Feature Description 
-  - Product Purchased : Type of treadmill bought — KP281, KP481, or KP781
-  - Age :	Customer's age in years
-  - Gender :	Male or Female
-  - Education : Years of education completed
-  - MaritalStatus : Single or Partnered
-  - Usage :	Average number of times the treadmill is used per week
-  - Income :	Annual income (in USD)
-  - Fitness :	Self-rated fitness level on a scale of 1 (poor) to 5 (excellent)
-  - Miles :	Average miles the customer expects to walk/run per week
+# Data Set
+  * Product Purchased: KP281, KP481, or KP781
+  * Age: In years
+  * Gender: Male / Female
+  * Education: In years
+  * MaritalStatus: Single or partnered
+  * Usage: The average number of times the customer plans to use the treadmill each week
+  * Income: Annual income (in $)
+  * Fitness: Self-rated fitness on a 1-to-5 scale
+  * Miles: The average number of miles the customer expects to walk/run each week
 
 # Milestones
-  - Data Import & Initial Exploration
-  - Data Cleaning & Preprocessing
-  - Non-Graphical Analysis
-  - Graphical Analysis
-  - Probability Analysis
-  - Customer Profiling
-  - Findings
-  - Recommendations
+  * Import the dataset and observe basic metrics like the shape of data, data types, and statistical summaries.
+  * Perform Non-Graphical Analysis, including value counts and unique attributes.
+  * Conduct Visual Analysis (Univariate & Bivariate) using distplots, countplots, histograms, and boxplots.
+  * Check correlation among attributes using Heatmaps.
+  * Calculate marginal and conditional probabilities using pandas crosstab.
+  * Detect missing values and outliers based on Z-scores and boxplots.
+  * Extract Business Insights based on the analysis.
+  * Provide business recommendations.
 
-# Findings from Non-Graphical Analysis
-  - Aerofit Treadmill Model-Wise Sales
-    - KP281: 44.44% of total treadmills sold
-    - KP481: 33.33% of total treadmills sold
-    - KP781: 22.22% of total treadmills sold
-  - Buyer Demographics
-    - ~58% of buyers are male
-    - ~67% of buyers are below 30 years; ~7% are above 40 years
-    - ~54% are moderately fit (Fitness = 3); ~84% have Fitness ≥ 3
-    - 90% have 14, 16, or 18 years of education
-    - ~60% are partnered
-  - Expected Usage
-    - ~67% plan to use the treadmill 3–4 days per week
-    - ~54% expect to run 51–100 miles/week
-    - ~20% expect to run 101–150 miles/week
-   
-# Findings from Graphical Analysis
-  - Product choice has strong positive correlation with :
-    - Income (0.62) – higher income → higher variant treadmill
-    - Fitness (0.59) – fitter individuals prefer premium models
-    - Miles (0.57) – more weekly miles → higher variant treadmill
-    - Usage (0.54) – frequent users opt for advanced treadmills
-    - Education (0.50) – more educated customers buy higher-end models
-  - Age is positively correlated with Education (0.51)
-  - Gender shows slight negative correlation with Fitness, Income, and Miles (male=0, female=1)
-  - Education is positively correlated with Income – more educated customers earn more
-  - Marital Status has some correlation with Age and Income
-  - Usage, Miles, and Fitness are highly inter-correlated
-  - Buyers with Income ≥ $70,000 and Miles > 210/week exclusively purchased KP781.
+# Findings
+  * No missing or null values were found in the dataset.
+  * Male buyers have higher value outliers from both an Income and Miles perspective.
+  * 44.44% of the treadmills sold are KP281, 33.33% are KP481, and 22.22% are KP781.
+  * Approximately 58% of AeroFit treadmill buyers are male.
+  * Approximately 67% of the buyers fall in the below 30 age group, and very few (approx 7%) fall in the above 40 age group.
+  * 90% of the buyers have an education level of 14, 16, or 18 years put together.
+  * Approximately 60% of the treadmill buyers are "Partnered".
+  * Approximately 84% of the buyers are moderately fit or better (Fitness >= 3).
+  * Approximately 67% of buyers want to use the machine for 3-4 days a week.
+  * Product choice has a high correlation with Income (0.62), Fitness (0.59), Miles (0.57), and Usage (0.54).
+  * As income, expected miles, and fitness levels increase, the purchase of the higher variant treadmill increases.
+  * If the customer's income is over $70,000 and expected miles are above 210, the KP781 is the choice made by all buyers.
 
-# Recommendations :
-  1. Pre-Sales Questionnaire
-    -  Collect key customer information during walk-ins or online inquiries :
-       - Income
-       - Fitness Level
-       - Expected Weekly Usage
-       - Expected Weekly Miles
-       - Gender
-       - Education
-       - Age
-       - Marital Status
-     This will allow personalized product recommendations and improve conversion rates.
+# Recommendations
+  * Implement a Pre-Sales Questionnaire to collect key customer information (Income, Fitness, Usage, Miles, Gender, Education, Age, Marital Status) during walk-ins or online inquiries to improve personalized recommendations and conversion rates.
+  * Demonstrate the KP781 first to high-income and active buyers (Income >= $70,000 and Miles > 210/week).
+  * Pitch the entry-level KP281 to males with lower usage/miles.
+  * Start with the KP281 for female buyers, moving to the KP481 if their usage/miles goals are higher, as the KP781 is rarely suited for female buyers based on current trends.
+  * Highlight durability, advanced features, and premium experience for the KP781 to affluent, active users in marketing campaigns.
+  * Promote affordability and ease-of-use for the KP281 to beginners or cost-conscious buyers.
+  * Pitch the KP481 as a balanced option for moderately active users who want better features than the KP281 without the premium cost.
+  * Optimize store layout by placing the KP781 in premium or VIP demonstration areas, placing the KP281 near the entrance for quick trials by first-time buyers, and placing the KP481 in a middle section for moderate users evaluating upgrades.
 
-  2. Product Demonstration Strategy
-     - High-Income & Active Buyers :
-       - Customers with Income ≥ $70,000 and Miles > 210/week → Demonstrate KP781 first
-       - Fit, active males with high income also fall in this category.
-     - Moderately Active or Budget-Conscious Buyers :
-       - Males with lower usage/miles → Pitch KP281
-       - Females → Start with KP281, then KP481 if usage/miles goals are higher
-       - KP781 is rarely suited for female buyers based on current sales trends
-     - General Rule :
-       - Higher Fitness, Income, Usage, and Miles → higher likelihood of choosing premium models (KP481/KP781)
-       - Younger, moderately fit, or lower-income customers → entry-level KP281 preferred.
-      
-  3. Marketing & Upselling
-     - Highlight durability, advanced features, and premium experience for KP781 to affluent, active users
-     - Promote affordability and ease-of-use for KP281 to beginners or cost-conscious buyers
-     - KP481 can be pitched as a balanced option for moderately active users who want better features than KP281 without the premium cost of KP781.
+# Colab Link
+  * https://colab.research.google.com/drive/1iuXoNdMgLG21OyhSZfSa9_yAGARXsP2S
 
-  4. Store Layout & Demo Placement
-     - Place KP781 in premium or VIP demonstration areas, focusing on active, high-income visitors
-     - Place KP281 near the entrance for quick trials, targeting first-time buyers or less active users
-     - KP481 in a middle section for moderate users evaluating upgrades
-    
+# Data Link
+  * https://drive.google.com/file/d/1GBjnoDhcbmr2M0EyIOipagb2tr3hhv4B/view?usp=drive_link
